@@ -1,0 +1,7 @@
+tunnel: a50c6c22-198a-4519-b3c8-fb012a87e7e0
+credentials-file: C:\Projects\.cloudflared\a50c6c22-198a-4519-b3c8-fb012a87e7e0.json
+
+ingress:
+  - hostname: izmeril-form.ru
+    service: http://localhost:5000
+  - service: http_status:404
